@@ -1,0 +1,24 @@
+# Copyright (c) 2026 Gregory L Lewis
+
+# ----- USER INPUT -----
+
+variable_cost = float(input("Enter total variable cost: $"))
+monthly_income = float(input("Enter monthly income: $"))
+actual_spending = float(input("Enter actual spending last month: $"))
+
+# ----- CALCULATIONS -----
+
+income_minus_variable = monthly_income - variable_cost
+balance_after_spending = monthly_income - variable_cost - actual_spending
+
+# ----- OUTPUT -----
+
+print("\n------ MONTHLY FINANCE SUMMARY ------")
+
+print(f"Variable Cost: ${variable_cost:,.2f}")
+print(f"Monthly Income: ${monthly_income:,.2f}")
+print(f"Actual Spending Last Month: ${actual_spending:,.2f}")
+
+print(f"\nMonthly Income - Variable Cost: ${income_minus_variable:,.2f}")
+
+print(f"Balance After Variable Cost and Actual Spending: ${balance_after_spending:,.2f}")
